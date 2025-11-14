@@ -1,0 +1,7 @@
+pandas
+tensorflow
+tensorflow.keras
+scikit-learn
+numpy
+opencv-python
+ultralytics
